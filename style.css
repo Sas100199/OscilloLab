@@ -1,0 +1,59 @@
+#oscilloscope {
+    background-color: #0a1a0a;
+    image-rendering: crisp-edges;
+}
+
+.grid-line {
+    stroke: #1a3a1a;
+    stroke-width: 1;
+}
+
+.grid-line.major {
+    stroke: #1a4a1a;
+    stroke-width: 1.5;
+}
+
+.grid-line.center {
+    stroke: #2a5a2a;
+    stroke-width: 2;
+}
+
+.control-group {
+    @apply bg-gray-700 p-4 rounded-lg shadow-inner border border-gray-600;
+}
+
+.slider {
+    @apply w-full h-2 bg-gray-600 rounded-lg appearance-none cursor-pointer;
+}
+
+.slider::-webkit-slider-thumb {
+    @apply appearance-none w-4 h-4 bg-green-400 rounded-full shadow-lg;
+}
+
+.slider::-moz-range-thumb {
+    @apply w-4 h-4 bg-green-400 rounded-full shadow-lg border-0;
+}
+
+.label-value {
+    @apply inline-block w-20 text-right font-mono text-sm;
+}
+
+.measurement-box {
+    @apply bg-gray-800 p-3 rounded-lg border border-gray-600 text-xs font-mono;
+}
+
+.tooltip {
+    @apply absolute bg-gray-900 text-green-400 text-xs rounded py-1 px-2 opacity-0 pointer-events-none transition-opacity shadow-lg;
+}
+
+.signal-btn {
+    @apply px-3 py-1 rounded text-xs font-medium transition-all;
+}
+
+.signal-btn.active {
+    @apply bg-green-500 text-black;
+}
+
+.signal-btn:not(.active) {
+    @apply bg-gray-600 text-gray-300 hover:bg-gray-500;
+}
